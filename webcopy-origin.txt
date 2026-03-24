@@ -1,0 +1,20 @@
+Uri: https://cdn.utmify.com.br/scripts/utms/latest.js
+File Name: C:\Downloaded Web Sites\mounjarogelatinaoficial.lovable.app\scripts\utms\latest.js
+Content Type: text/javascript
+
+Uri: https://mounjarogelatinaoficial.lovable.app/
+File Name: C:\Downloaded Web Sites\mounjarogelatinaoficial.lovable.app\index.htm
+Content Type: text/html
+
+Uri: https://mounjarogelatinaoficial.lovable.app/assets/index--YUisHCK.js
+File Name: C:\Downloaded Web Sites\mounjarogelatinaoficial.lovable.app\assets\index--YUisHCK.js
+Content Type: text/javascript
+
+Uri: https://mounjarogelatinaoficial.lovable.app/assets/index-CYUV9z_w.css
+File Name: C:\Downloaded Web Sites\mounjarogelatinaoficial.lovable.app\assets\index-CYUV9z_w.css
+Content Type: text/css
+
+Uri: https://mounjarogelatinaoficial.lovable.app/~flock.js
+File Name: C:\Downloaded Web Sites\mounjarogelatinaoficial.lovable.app\~flock.js
+Content Type: text/javascript
+
